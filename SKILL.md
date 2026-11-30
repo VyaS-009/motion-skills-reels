@@ -1,6 +1,6 @@
 ---
 name: motion-skills-reels
-description: Analyze, storyboard, build, revise, and deliver short-form motion graphics. Use for Instagram Reels, TikToks, and YouTube Shorts when the user shares a reference or asks to match its motion, recolor it, preserve an approved script, render at 60 fps, write a matching caption, or organize a final delivery folder.
+description: Analyze, storyboard, build, revise, and deliver short-form motion graphics. Use for Instagram Reels, TikToks, and YouTube Shorts when the user shares a reference or asks to match its motion, recolor it, preserve an approved script, render at 60 fps, write a matching caption, review a draft for weak motion, or organize a final delivery folder.
 ---
 
 # Motion skills for reels
@@ -23,13 +23,13 @@ Record what changes, what the viewer sees and hears, and what each beat does. Tr
 
 ## 3. Script and frame review
 
-Follow the project's approval requirements. When both the script and the frame sheet are approved, proceed to render. Include the text hook, visual hook, withheld reveal, and timed on-screen words. Write what each beat accomplishes. Compare motion, mask direction, layout, and pacing with the reference. An object carried through the hook, reveal, and close can connect those beats.
+Follow the project's approval requirements. When both the script and the frame sheet are approved, proceed to render. Include the text hook, visual hook, withheld reveal, and timed on-screen words. Write what each beat accomplishes. Compare motion, mask direction, layout, and pacing with the reference. An object carried through the hook, reveal, and close can connect those beats. Use [motion direction and review](references/motion-direction.md) to design the hero beat, choose motivated transitions and check the first stills.
 
 Build review stills at several moments per beat, including mid-transition. Check phone readability, branding, and text safe areas. Describe illustrative states of products or workflows as illustrative in the delivery notes. Send the frame sheet and wait if approval is still required. Use [production checks](references/production-checks.md) for the picture and sound audit.
 
 ## 4. Render and deliver
 
-Reuse the project's rendering tools and make animation a function of the current frame. Place sound cues on important visible actions. Verify dimensions, encoded frame rate, duration, safe area, audio and end hold on the exact output file. Keep the editable source and report relevant diagnostic failures.
+Reuse the project's rendering tools and make animation a function of the current frame. Place sound cues on important visible actions. Verify dimensions, encoded frame rate, duration, safe area, audio and end hold on the exact output file. Use the G0–G5 review in [motion direction and review](references/motion-direction.md). Fix failed checks and verify the new export. Keep the editable source and report relevant diagnostic failures.
 
 For caption matching, map the original lead, paragraph rhythm, detail level, CTA placement and tags. Write fresh copy in the brand voice, use verified claims and the approved ask, and credit the source where appropriate. Respect the requested limit and avoid unapproved promises such as automated DMs or free assets. Save a plain caption.txt next to the final MP4 when a delivery folder is requested.
 
