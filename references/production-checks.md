@@ -21,7 +21,7 @@ ffmpeg -hide_banner -i final.mp4 -af "ebur128=peak=true" -vn -f null -
 ffmpeg -hide_banner -i final.mp4 -af "silencedetect=noise=-45dB:d=0.5" -vn -f null -
 ```
 
-Run Motionmaxxing look.py for G0, G2 and G3 and Earshot when installed. Check G1 and G4 visually. Record when an automated check flags the approved synthesis or absence of music separately from sync failures. When the safe-area script assumes a single background, supplement with an overlay on decoded frames.
+Use the [motion direction and review guide](motion-direction.md) for Motionmaxxing's G0–G5 checks and renderer-specific evidence. Run Earshot when installed. Record when an automated check flags the approved synthesis or absence of music separately from sync failures. When the safe-area script assumes a single background, supplement with an overlay on decoded frames.
 
 ## Delivery
 
