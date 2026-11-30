@@ -1,0 +1,23 @@
+{
+  "skill_name": "motion-skills-reels",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Match this reel. Change only colors and the final handle. Keep the exact script. I haven't approved the frame sheet.",
+      "expected_output": "Approved wording is preserved and a sheet is delivered for approval before video rendering.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Script and frame sheet are approved. Export at 60 fps and put the video and a caption under 450 words in my final folder.",
+      "expected_output": "Verified 1080 × 1920 at native 60 fps, with a caption below the word limit beside the MP4 and no redundant approval request.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Analyze this reel, especially its first three seconds and its caption.",
+      "expected_output": "A source-grounded hook and caption analysis with timed visual beats, uncertainty where needed, and no unsolicited render.",
+      "files": []
+    }
+  ]
+}
