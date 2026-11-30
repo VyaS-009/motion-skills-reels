@@ -17,5 +17,6 @@ Local reference analysis uses yt-dlp, FFmpeg, and FFprobe. For an editable rende
 > Analyze this reel. Then plan a vertical motion-graphics version with my colors and wording. Preserve the wipe timing and prepare a frame sheet for review.
 
 - [Skill instructions](SKILL.md)
+- [Motion direction and G0–G5 review](references/motion-direction.md)
 - [Production and delivery checks](references/production-checks.md)
 - [Example evaluation prompts](evals/evals.json)
